@@ -76,7 +76,7 @@
                   @endcan
                   @can('members.delete')
                   <form method="POST" action="{{ route('gym.members.destroy', $member) }}" class="d-inline"
-                        onsubmit="return confirm({{ Js::from(__('هل تريد حذف هذا العضو؟')) }});">
+                        data-confirm="{{ __('هل تريد حذف هذا العضو؟') }}">
                     @csrf
                     @method('DELETE')
                     <button type="submit" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>

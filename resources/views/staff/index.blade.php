@@ -67,7 +67,7 @@
                   </a>
                   @if ($user->id !== auth()->id())
                     <form method="POST" action="{{ route('gym.staff.destroy', $user) }}" class="d-inline"
-                          onsubmit="return confirm({{ Js::from(__('هل تريد حذف هذا الموظف؟')) }});">
+                          data-confirm="{{ __('هل تريد حذف هذا الموظف؟') }}">
                       @csrf
                       @method('DELETE')
                       <button type="submit" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>

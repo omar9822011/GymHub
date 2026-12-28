@@ -130,7 +130,7 @@
 
         @if ($member->user_id)
           <form method="POST" action="{{ route('gym.members.account.destroy', $member) }}" class="mt-3"
-                onsubmit="return confirm({{ Js::from(__('هل تريد حذف حساب الدخول؟')) }});">
+                data-confirm="{{ __('هل تريد حذف حساب الدخول؟') }}">
             @csrf
             @method('DELETE')
             <button type="submit" class="btn btn-outline-danger btn-sm">{{ __('حذف الحساب') }}</button>

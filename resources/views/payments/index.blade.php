@@ -65,7 +65,7 @@
                   @endcan
                   @can('payments.delete')
                   <form method="POST" action="{{ route('gym.payments.destroy', $payment) }}" class="d-inline"
-                        onsubmit="return confirm({{ Js::from(__('هل تريد حذف هذه الدفعة؟')) }});">
+                        data-confirm="{{ __('هل تريد حذف هذه الدفعة؟') }}">
                     @csrf
                     @method('DELETE')
                     <button type="submit" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
