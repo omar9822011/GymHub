@@ -307,6 +307,7 @@
 </head>
 
 <body class="layout-fixed sidebar-expand-lg bg-body-tertiary">
+    @include('partials.loader')
 @php
   $menu = [
     ['gym.dashboard',     'لوحة التحكم',      'bi-speedometer2',     'dashboard.view'],

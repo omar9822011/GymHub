@@ -95,6 +95,7 @@
 </head>
 
 <body>
+    @include('partials.loader')
 
 
   <header class="topbar">

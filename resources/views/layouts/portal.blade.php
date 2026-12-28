@@ -113,6 +113,7 @@
 </head>
 
 <body>
+    @include('partials.loader')
 @php
   $links = [
     ['portal.home',     'الرئيسية',      'bi-house'],

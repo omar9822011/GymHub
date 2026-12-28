@@ -13,6 +13,7 @@
   @include('partials.theme-transition')
 </head>
 <body>
+    @include('partials.loader')
 @include('partials.auth-bg')
 
 <div class="card">
