@@ -15,7 +15,6 @@ RUN sed -i 's!/var/www/html!/var/www/html/public!g' /etc/apache2/sites-available
 WORKDIR /var/www/html
 COPY . .
 COPY --from=assets /app/public/build ./public/build
-RUN composer install --optimize-autoloader --no-dev --no-interaction \
-    && sed -i 's/\r$//' docker/start.sh \
-    && chown -R www-data:www-data storage bootstrap/cache
+RUN sed -i 's/\r$//' build.sh docker/start.sh \
+    && sh build.sh
 CMD ["sh", "docker/start.sh"]
