@@ -10,7 +10,6 @@
   @include('partials.theme-transition')
 </head>
 <body class="text-slate-900 dark:text-slate-100 antialiased">
-    @include('partials.loader')
     <div class="max-w-5xl mx-auto px-4 py-8">
         <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
             <div>
@@ -157,6 +156,5 @@
         }
     </script>
 @include('partials.theme-toggle')
-@include('partials.rain')
 </body>
 </html>

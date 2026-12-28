@@ -95,7 +95,6 @@
 </head>
 
 <body>
-    @include('partials.loader')
 
 
   <header class="topbar">
@@ -200,6 +199,5 @@
 @include('partials.theme-toggle')
 
 @include('partials.arm')
-@include('partials.rain')
 </body>
 </html>

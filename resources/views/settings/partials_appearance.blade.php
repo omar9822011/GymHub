@@ -4,7 +4,6 @@
     $themeCurrent = \App\Services\ThemeService::current();
 @endphp
 
-<!-- GYM-INLINE-APPEARANCE-START -->
 
 
             
@@ -98,4 +97,3 @@
         }
     }
 </script>
-<!-- GYM-INLINE-APPEARANCE-END -->

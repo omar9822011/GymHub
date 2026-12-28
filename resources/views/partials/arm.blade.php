@@ -19,9 +19,8 @@
     #gym-arm { position: relative; inset: auto; width: 100%; height: 380px; margin-top: 24px; }
   }
 </style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-(() => {
+const ghArm = () => {
   const hero = document.querySelector('.hero');
   if (!hero || !window.THREE) return;
 
@@ -279,5 +278,11 @@
     requestAnimationFrame(frame);
   };
   requestAnimationFrame(frame);
-})();
+};
+if (window.innerWidth >= 992) {
+  const lib = document.createElement('script');
+  lib.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+  lib.onload = ghArm;
+  document.head.appendChild(lib);
+}
 </script>

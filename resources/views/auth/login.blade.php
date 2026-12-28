@@ -13,8 +13,6 @@
   @include('partials.theme-transition')
 </head>
 <body>
-    @include('partials.loader')
-@include('partials.preloader')
 @include('partials.auth-bg')
 
 <div class="card">
@@ -61,6 +59,5 @@
 
 @include('partials.auth-js')
 @include('partials.theme-toggle')
-@include('partials.rain')
 </body>
 </html>

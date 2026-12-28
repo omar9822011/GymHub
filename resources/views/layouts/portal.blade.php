@@ -113,8 +113,6 @@
 </head>
 
 <body>
-    @include('partials.loader')
-@include('partials.preloader')
 @php
   $links = [
     ['portal.home',     'الرئيسية',      'bi-house'],
@@ -170,6 +168,5 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 @include('partials.motion-js')
 @include('partials.theme-toggle')
-@include('partials.rain')
 </body>
 </html>

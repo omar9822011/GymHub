@@ -28,9 +28,7 @@
         <div class="row g-3">
           <div class="col-md-4">
             <label class="form-label" for="currency">{{ __('رمز العملة') }}</label>
-            <input type="text" id="currency" name="currency" class="form-control" maxlength="10"
-                   placeholder="{{ __('مثل: ₪ أو $ أو د.أ') }}"
-                   value="{{ old('currency', $currency) }}" required>
+            @include('settings._currency')
             <div class="form-text">{{ __('بيظهر بعد كل سعر في النظام.') }}</div>
           </div>
 
