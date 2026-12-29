@@ -11,7 +11,6 @@
     <div class="alert alert-danger">{{ __(session('error')) }}</div>
   @endif
 
-  @include('members._excel')
 
   <div class="card">
     <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center">

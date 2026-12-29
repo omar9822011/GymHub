@@ -119,6 +119,13 @@ Route::middleware(['auth', RoleMiddleware::class . ':super_admin,sub_admin,admin
 
     Route::get('/gym/settings', [SettingController::class, 'index'])->middleware('can:settings.manage')->name('gym.settings');
     Route::put('/gym/settings', [SettingController::class, 'update'])->middleware('can:settings.manage')->name('gym.settings.update');
+    Route::put('/gym/appearance', function (\Illuminate\Http\Request $request) {
+        $data = $request->validate(['color_scheme' => ['required', 'in:green,red,blue,purple,orange']]);
+        \App\Models\Setting::set('color_scheme', $data['color_scheme']);
+
+        return redirect()->route('gym.settings');
+    })->middleware('can:settings.manage')->name('gym.colors.update');
+    Route::put('/gym/plans', [\App\Http\Controllers\PlanController::class, 'update'])->middleware('can:settings.manage')->name('gym.plans.update');
 });
 
 

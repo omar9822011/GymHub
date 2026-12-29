@@ -60,5 +60,6 @@
 
 @include('partials.auth-js')
 @include('partials.theme-toggle')
+@include('partials.rain')
 </body>
 </html>

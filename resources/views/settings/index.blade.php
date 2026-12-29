@@ -49,6 +49,8 @@
       </form>
     </div>
   </div>
+@include('settings._plans')
+@include('settings._colors')
 @include('settings.partials_appearance')
 @endsection
 

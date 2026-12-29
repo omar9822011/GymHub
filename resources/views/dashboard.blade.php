@@ -76,4 +76,6 @@
       </table>
     </div>
   </div>
+@include('partials.revenue')
+@include('partials.expiring')
 @endsection
