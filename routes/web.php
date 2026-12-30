@@ -50,6 +50,10 @@ Route::middleware(['auth', RoleMiddleware::class . ':member'])->prefix('me')->na
 Route::middleware(['auth', RoleMiddleware::class . ':super_admin,sub_admin,admin'])->group(function () {
     Route::redirect('/dashboard', '/gym');
 
+    Route::get('/reception', [\App\Http\Controllers\ReceptionController::class, 'index'])->middleware('can:members.view')->name('gym.reception');
+    Route::post('/reception/{member}/check-in', [\App\Http\Controllers\ReceptionController::class, 'checkIn'])->middleware('can:members.view')->name('gym.reception.checkin');
+    Route::put('/reception/{attendance}/check-out', [\App\Http\Controllers\ReceptionController::class, 'checkOut'])->middleware('can:members.view')->name('gym.reception.checkout');
+
     Route::get('/gym', [DashboardController::class, 'index'])->middleware('can:dashboard.view')->name('gym.dashboard');
 
     Route::get('/gym/members', [MemberController::class, 'index'])->middleware('can:members.view')->name('gym.members');

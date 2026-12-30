@@ -311,6 +311,7 @@
 @php
   $menu = [
     ['gym.dashboard',     'لوحة التحكم',      'bi-speedometer2',     'dashboard.view'],
+    ['gym.reception',     'الاستقبال',        'bi-door-open',        'members.view'],
     ['gym.members',       'الأعضاء',          'bi-people',           'members.view'],
     ['gym.subscriptions', 'الاشتراكات',       'bi-card-checklist',   'subscriptions.view'],
     ['gym.classes',       'الحصص والجدول',    'bi-calendar-week',    'classes.view'],
