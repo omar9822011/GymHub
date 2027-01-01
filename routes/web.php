@@ -145,3 +145,5 @@ Route::get('/gym/expiring', function () {
 
     return view('gym.expiring', compact('subs'));
 })->middleware(['auth', \App\Http\Middleware\RoleMiddleware::class . ':super_admin,sub_admin,admin', 'can:subscriptions.view'])->name('gym.expiring');
+
+require __DIR__ . '/password.php';

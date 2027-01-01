@@ -50,7 +50,13 @@
         </label>
 
         <button type="submit" class="primary stagger" style="--d: .6s"><span class="spinner"></span>{{ __('دخول') }}</button>
-    </form>
+      @if (session('status'))
+    <p style="text-align:center;color:#22c55e">{{ __(session('status')) }}</p>
+  @endif
+  <p style="text-align:center;margin:12px 0 0">
+    <a href="{{ route('password.request') }}" style="color:#22c55e">{{ __('نسيت كلمة السر؟') }}</a>
+  </p>
+</form>
 
     <div class="switch stagger" style="--d: .7s">
         {{ __('ليس لديك حساب؟') }}

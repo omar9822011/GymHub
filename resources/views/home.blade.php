@@ -201,5 +201,6 @@
 
 @include('partials.arm')
 @include('partials.rain')
+@include('partials.micro')
 </body>
 </html>

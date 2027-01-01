@@ -414,5 +414,6 @@
 @stack('scripts')
 @include('partials.theme-toggle')
 @include('partials.rain')
+@include('partials.micro')
 </body>
 </html>

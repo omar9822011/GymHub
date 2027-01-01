@@ -349,5 +349,16 @@
     "لا يوجد اشتراك فعّال لهذا العضو": "This member has no active subscription",
     "العضو مسجّل دخوله بالفعل": "This member is already checked in",
     "تم تسجيل الدخول": "Checked in",
-    "تم تسجيل الخروج": "Checked out"
+    "تم تسجيل الخروج": "Checked out",
+    "نسيت كلمة السر؟": "Forgot your password?",
+    "أرسل الرابط": "Send link",
+    "رجوع لتسجيل الدخول": "Back to login",
+    "إذا كان البريد مسجلاً عندنا، رح يوصلك رابط لتغيير كلمة السر": "If that email is registered, a reset link is on its way",
+    "كلمة السر الجديدة": "New password",
+    "الرابط غير صالح أو انتهت مدته": "This link is invalid or has expired",
+    "تم تغيير كلمة السر، سجّل دخولك": "Password changed, please log in",
+    "محاولات كثيرة": "Too many attempts",
+    "استنى دقيقة وبعدين جرّب مرة ثانية.": "Wait a minute, then try again.",
+    "الصفحة الرئيسية": "Home page",
+    "اضغط مطولاً للتأكيد": "Press and hold to confirm"
 }
