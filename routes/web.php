@@ -147,3 +147,5 @@ Route::get('/gym/expiring', function () {
 })->middleware(['auth', \App\Http\Middleware\RoleMiddleware::class . ':super_admin,sub_admin,admin', 'can:subscriptions.view'])->name('gym.expiring');
 
 require __DIR__ . '/password.php';
+
+require __DIR__ . '/activity.php';

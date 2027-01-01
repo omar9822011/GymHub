@@ -15,6 +15,7 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         app()->setFallbackLocale('ar');
+        \App\Support\ActivityRecorder::register();
 
         try {
             app()->setLocale(Setting::get('locale', 'ar'));

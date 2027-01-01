@@ -320,6 +320,7 @@
     ['gym.equipment',     'الأجهزة والصيانة', 'bi-wrench-adjustable', 'equipment.view'],
     ['gym.payments',      'المدفوعات',        'bi-cash-coin',        'payments.view'],
     ['gym.staff',         'الموظفون',         'bi-shield-lock',      'staff.manage'],
+    ['gym.activity', 'سجل النشاط', 'bi-clock-history', 'staff.manage'],
     ['gym.settings',      'الإعدادات',        'bi-gear',             'settings.manage'],
   ];
 @endphp
