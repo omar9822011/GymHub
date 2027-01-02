@@ -78,7 +78,7 @@
                   </a>
                   @endcan
                   @can('subscriptions.edit')
-                  @if ($subscription->status !== 'cancelled')
+                  @if ($subscription->status !== 'cancelled' && ! $subscription->member?->subscriptions()->where('status', '!=', 'cancelled')->whereDate('end_date', '>', $subscription->end_date)->exists())
                   <form method="POST" action="{{ route('gym.subscriptions.renew', $subscription) }}" class="d-inline"
                         data-type="renew" data-confirm="{{ __('هل تريد تجديد هذا الاشتراك؟') }}">
                     @csrf

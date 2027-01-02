@@ -304,6 +304,7 @@
   @include('partials.motion-css')
   @include('partials.theme-head')
   @include('partials.theme-transition')
+@include('partials.youth')
 </head>
 
 <body class="layout-fixed sidebar-expand-lg bg-body-tertiary">
@@ -416,5 +417,6 @@
 @include('partials.theme-toggle')
 @include('partials.rain')
 @include('partials.micro')
+@include('partials.tabs')
 </body>
 </html>

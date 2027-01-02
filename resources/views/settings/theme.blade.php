@@ -8,6 +8,7 @@
     {!! \App\Services\ThemeService::renderHeadTags() !!}
   @include('partials.theme-head')
   @include('partials.theme-transition')
+@include('partials.youth')
 </head>
 <body class="text-slate-900 dark:text-slate-100 antialiased">
     <div class="max-w-5xl mx-auto px-4 py-8">

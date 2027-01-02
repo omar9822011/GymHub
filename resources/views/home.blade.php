@@ -92,6 +92,7 @@
   @include('partials.motion-css')
   @include('partials.theme-head')
   @include('partials.theme-transition')
+@include('partials.youth')
 </head>
 
 <body>
