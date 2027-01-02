@@ -88,6 +88,7 @@
     .plan .duration { color: var(--muted); margin-bottom: 20px; }
 
     .footer { border-top: 1px solid var(--line); padding: 26px 0; color: var(--muted); }
+  /*gh-home*/ .topbar .btn, .hero .btn { display:inline-flex; align-items:center; justify-content:center; height:44px; white-space:nowrap; } .brand { white-space:nowrap; } @media (max-width:575.98px) { .topbar .btn { padding:0 12px; font-size:.85rem; } .hero .btn { width:100%; } } @media (max-width:419.98px) { .brand { font-size:0; gap:0; } .brand-badge { font-size:1.1rem; } }
   </style>
   @include('partials.motion-css')
   @include('partials.theme-head')
@@ -123,7 +124,6 @@
       <p class="mt-3 mb-4">{{ __('تمارين ومدربون محترفون وأجهزة حديثة في مكان واحد.') }}</p>
       <div class="d-flex flex-wrap gap-2">
         <a href="#plans" class="btn btn-gym">{{ __('اطّلع على الباقات') }}</a>
-        <a href="{{ route('login') }}" class="btn btn-line">{{ __('تسجيل الدخول') }}</a>
       </div>
     </div>
   </section>
