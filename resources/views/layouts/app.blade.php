@@ -349,7 +349,7 @@
           </a>
         </li>
         <li class="nav-item">
-          <form method="POST" action="{{ route('logout') }}" class="m-0">
+          <form method="POST" action="{{ route('logout') }}" class="m-0" data-type="logout" data-confirm="{{ __('هل تريد تسجيل الخروج؟') }}">
             @csrf
             <button type="submit" class="nav-link logout-btn">
               <i class="bi bi-box-arrow-right"></i> {{ __('خروج') }}

@@ -80,7 +80,7 @@
                   @can('subscriptions.edit')
                   @if ($subscription->status !== 'cancelled')
                   <form method="POST" action="{{ route('gym.subscriptions.renew', $subscription) }}" class="d-inline"
-                        onsubmit="return confirm(this.dataset.msg)" data-msg="{{ __('هل تريد تجديد هذا الاشتراك؟') }}">
+                        data-type="renew" data-confirm="{{ __('هل تريد تجديد هذا الاشتراك؟') }}">
                     @csrf
                     <button type="submit" class="btn btn-sm btn-outline-secondary" title="{{ __('تجديد') }}"><i class="bi bi-arrow-repeat"></i></button>
                   </form>
