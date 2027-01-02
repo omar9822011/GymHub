@@ -76,6 +76,34 @@ class SubscriptionController extends Controller
         return redirect()->route('gym.subscriptions')->with('success', 'تم حذف الاشتراك');
     }
 
+    public function renew(Subscription $subscription)
+    {
+        $plan = $subscription->membershipPlan;
+
+        if (! $plan || ! $plan->is_active || $subscription->status === 'cancelled') {
+            return redirect()->route('gym.subscriptions')->with('error', 'لا يمكن تجديد هذا الاشتراك');
+        }
+
+        $lastEnd = Subscription::where('member_id', $subscription->member_id)
+            ->where('status', '!=', 'cancelled')
+            ->max('end_date');
+
+        $start = $lastEnd && Carbon::parse($lastEnd)->gte(today())
+            ? Carbon::parse($lastEnd)->addDay()
+            : today();
+
+        Subscription::create([
+            'member_id' => $subscription->member_id,
+            'membership_plan_id' => $plan->id,
+            'start_date' => $start->toDateString(),
+            'end_date' => $start->copy()->addDays($plan->duration_in_days)->toDateString(),
+            'price' => $plan->price,
+            'status' => 'active',
+        ]);
+
+        return redirect()->route('gym.subscriptions')->with('success', 'تم تجديد الاشتراك');
+    }
+
     private function formData(Subscription $subscription): array
     {
         return [

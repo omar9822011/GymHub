@@ -78,6 +78,7 @@ Route::middleware(['auth', RoleMiddleware::class . ':super_admin,sub_admin,admin
     Route::get('/gym/subscriptions/{subscription}/edit', [SubscriptionController::class, 'edit'])->middleware('can:subscriptions.edit')->name('gym.subscriptions.edit');
     Route::put('/gym/subscriptions/{subscription}', [SubscriptionController::class, 'update'])->middleware('can:subscriptions.edit')->name('gym.subscriptions.update');
     Route::delete('/gym/subscriptions/{subscription}', [SubscriptionController::class, 'destroy'])->middleware('can:subscriptions.delete')->name('gym.subscriptions.destroy');
+    Route::post('/gym/subscriptions/{subscription}/renew', [SubscriptionController::class, 'renew'])->middleware('can:subscriptions.edit')->name('gym.subscriptions.renew');
 
     Route::get('/gym/classes', [GymClassController::class, 'index'])->middleware('can:classes.view')->name('gym.classes');
     Route::get('/gym/classes/create', [GymClassController::class, 'create'])->middleware('can:classes.edit')->name('gym.classes.create');

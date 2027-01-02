@@ -77,6 +77,15 @@
                     <i class="bi bi-pencil"></i>
                   </a>
                   @endcan
+                  @can('subscriptions.edit')
+                  @if ($subscription->status !== 'cancelled')
+                  <form method="POST" action="{{ route('gym.subscriptions.renew', $subscription) }}" class="d-inline"
+                        data-confirm="{{ __('هل تريد تجديد هذا الاشتراك؟') }}">
+                    @csrf
+                    <button type="submit" class="btn btn-sm btn-outline-secondary" title="{{ __('تجديد') }}"><i class="bi bi-arrow-repeat"></i></button>
+                  </form>
+                  @endif
+                  @endcan
                   @can('subscriptions.delete')
                   <form method="POST" action="{{ route('gym.subscriptions.destroy', $subscription) }}" class="d-inline"
                         data-confirm="{{ __('هل تريد حذف هذا الاشتراك؟') }}">
